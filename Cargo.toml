@@ -13,12 +13,12 @@ keywords = ["pdf", "imposition", "print", "n-up", "booklet"]
 categories = ["command-line-utilities"]
 
 [dependencies]
-lopdf = "0.46"
+lopdf = "0.48"
 serde = { version = "1", features = ["derive"] }
 toml = "1.1"
 
 [dependencies.mimalloc]
-version = "0.1"
+version = "3.7"
 optional = true
 
 [features]
